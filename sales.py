@@ -69,6 +69,3 @@ class OnlineSalesRegisterCollector:
         elif len(str(telephone_number)) > 10:
             raise ValueError('Необходимо ввести 10 цифр после "+7"')
         return '+7' + str(telephone_number)
-
-kassa = OnlineSalesRegisterCollector()
-print(kassa.get_telephone_number(123456790))
